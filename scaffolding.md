@@ -13,6 +13,8 @@ The example column uses a hypothetical **acme-app** project.
 | ----------------------------------------- | --------------- | ------------------- |
 | `foundation-android-project-layout`       | repository name | `acme-app`          |
 | `@iqkv/foundation-android-project-layout` | package name    | `@iqkv/acme-app`    |
+| `AppName`                                 | app name        | `AcmeApp`           |
+| `com.iqkv.appname`                        | application ID  | `com.iqkv.acmeapp`  |
 
 ---
 
@@ -32,7 +34,9 @@ foundation-android-project-layout  →  acme-app
 ```
 
 Common places: `README.md`, `package.json`, `docs/**`, `.github/**`,
-`.devcontainer/devcontainer.json`, `scaffolding.md`.
+`.devcontainer/devcontainer.json`, `scaffolding.md`, and — for `AppName` /
+`com.iqkv.appname` — `settings.gradle.kts`, `app/build.gradle.kts`, and
+`app/src/**`.
 
 ### 3. Update `package.json`
 

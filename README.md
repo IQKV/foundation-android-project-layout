@@ -1,6 +1,6 @@
 # Android App Project Layout 🚀
 
-GitHub template for bootstrapping Android app repositories on the iQ Key Value platform. Provides the standard repository layout — docs skeleton, GitHub community health files, CI workflows, git hooks, and a dev container — with no app source, so you can drop in your Android Studio project and start building.
+GitHub template for bootstrapping Android app repositories on the iQ Key Value platform. Provides the standard repository layout — docs skeleton, GitHub community health files, CI workflows, git hooks, and a dev container — plus a minimal, fully native Kotlin/Jetpack Compose app module to build on.
 
 ## About
 
@@ -8,19 +8,19 @@ This template gives you a production-ready starting point for a new Android repo
 
 - **Documentation skeleton** — `docs/api`, `docs/architecture`, and `docs/deployment` stubs to fill in as the app grows
 - **GitHub community health files** — code of conduct, contributing, security, support, issue templates, PR template, CODEOWNERS, and issue labels
-- **CI workflows** — commit-message and PR-title checks, plus a Node.js build pipeline for the repository tooling
+- **CI workflows** — commit-message and PR-title checks, an Android build pipeline (ktlint, Android lint, unit tests, `assembleDebug`), plus a Node.js pipeline for the repository tooling
 - **Git hooks** — Husky + lint-staged run the formatter and linter on every commit, and commitlint enforces Conventional Commits
 - **Dev container** — a ready `.devcontainer` for a consistent development environment
 - **Release tooling** — `release-it` with the conventional-changelog plugin
 - **Agent guidance** — `AGENTS.md` describing the working agreement and quality gates
 
-The template intentionally ships **no Android source** — add your Android Studio project, then wire the build workflow to it.
+The template ships a **minimal Jetpack Compose app** (`app/`) — a single `MainActivity`, Material 3 theming with dynamic color, and an edge-to-edge layout — as the starting point to build on.
 
 ## Template Usage
 
 1. Click **[Use this template](https://github.com/IQKV/foundation-android-project-layout/generate)** to create your repository
 2. Run through [scaffolding.md](scaffolding.md) to replace the `foundation-android-project-layout` / `@iqkv/foundation-android-project-layout` tokens
-3. Add your Android Studio project and wire up the build configuration
+3. Rename the `com.iqkv.appname` namespace/application ID and the `AppName` theme
 4. Rewrite this `README.md` — use [README.template.md](README.template.md) as the target structure
 5. Delete `scaffolding.md` when you are done
 
@@ -34,7 +34,7 @@ The template intentionally ships **no Android source** — add your Android Stud
 
 ## Tech Stack
 
-- Kotlin / Android Studio (app source — bring your own)
+- Kotlin + Jetpack Compose (Material 3), built with Android Gradle plugin 9
 - Node.js >= 24.11.0 & pnpm (repository tooling: git hooks, formatter, linter, release)
 - Husky + lint-staged for git hooks
 - Commitlint (Conventional Commits) + Commitizen
@@ -44,7 +44,7 @@ The template intentionally ships **no Android source** — add your Android Stud
 
 ## Prerequisites
 
-- Android Studio with an Android SDK / JDK (to build a Kotlin app)
+- Android Studio with Android SDK 37 and JDK 17+ (to build the app)
 - Node.js >= 24.11.0 & pnpm (git hooks and tooling)
 - Git
 
@@ -70,7 +70,9 @@ pnpm run lint
 ├── .devcontainer/      # Dev container definition
 ├── .github/            # Workflows, community health files, issue/PR templates
 ├── .husky/             # Git hooks
+├── app/                # Jetpack Compose app module (Kotlin source + resources)
 ├── docs/               # API / architecture / deployment documentation stubs
+├── gradle/             # Version catalog (libs.versions.toml) and wrapper
 ├── AGENTS.md           # Working agreement and quality gates
 ├── scaffolding.md      # Token map for instantiating the template
 └── package.json        # Repository tooling and scripts
