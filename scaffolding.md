@@ -9,10 +9,10 @@ Every token that must be replaced when creating a new project from
 
 The example column uses a hypothetical **acme-app** project.
 
-| Token                                   | Kind            | Example replacement |
-| --------------------------------------- | --------------- | ------------------- |
-| `foundation-android-project-layout`     | repository name | `acme-app`          |
-| `@iqkv/foundation-android-project-layout` | package name  | `@iqkv/acme-app`    |
+| Token                                     | Kind            | Example replacement |
+| ----------------------------------------- | --------------- | ------------------- |
+| `foundation-android-project-layout`       | repository name | `acme-app`          |
+| `@iqkv/foundation-android-project-layout` | package name    | `@iqkv/acme-app`    |
 
 ---
 

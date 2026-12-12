@@ -35,7 +35,7 @@ The template intentionally ships **no Android source** — add your Android Stud
 ## Tech Stack
 
 - Kotlin / Android Studio (app source — bring your own)
-- Node.js >= 22.13.0 & pnpm (repository tooling: git hooks, formatter, linter, release)
+- Node.js >= 24.11.0 & pnpm (repository tooling: git hooks, formatter, linter, release)
 - Husky + lint-staged for git hooks
 - Commitlint (Conventional Commits) + Commitizen
 - oxfmt + Stylelint for formatting and linting
@@ -45,7 +45,7 @@ The template intentionally ships **no Android source** — add your Android Stud
 ## Prerequisites
 
 - Android Studio with an Android SDK / JDK (to build a Kotlin app)
-- Node.js >= 22.13.0 & pnpm (git hooks and tooling)
+- Node.js >= 24.11.0 & pnpm (git hooks and tooling)
 - Git
 
 ## Quick Start

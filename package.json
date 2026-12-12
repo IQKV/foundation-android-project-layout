@@ -7,7 +7,7 @@
     "formatter:check": "oxfmt --check",
     "formatter:write": "oxfmt --write",
     "lint": "pnpm lint:stylelint",
-    "lint:stylelint": "stylelint \"**/*.css\" --aei",
+    "lint:stylelint": "stylelint \"**/*.css\" --allow-empty-input",
     "node_modules:cleanup": "rm -rf node_modules",
     "prepare": "husky",
     "release": "release-it --ci"
@@ -20,7 +20,7 @@
     "glob": "^15.0.3",
     "husky": "9.1.7",
     "lint-staged": "^17.7.0",
-    "oxfmt": "^0.60.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
     "release-it": "^21.2.0",
@@ -42,6 +42,9 @@
     "commitizen": {
       "path": "cz-conventional-changelog"
     }
+  },
+  "engines": {
+    "node": ">=24.11.0"
   },
   "packageManager": "pnpm@10.33.2"
 }
