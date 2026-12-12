@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Backup rules for API 30 and below. Add <include>/<exclude> to narrow what is backed up. -->
+<full-backup-content />
