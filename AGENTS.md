@@ -93,8 +93,15 @@ Follow the PR template. Keep the body current — it is the durable record maint
 Run these before presenting a result:
 
 ```bash
+# Repository tooling (any OS)
 pnpm run formatter:check   # formatting
 pnpm run lint              # lint
+
+# Android app (requires the Android SDK and JDK 17+)
+./gradlew ktlintCheck        # Kotlin lint (ktlint)
+./gradlew lintDebug          # Android lint
+./gradlew testDebugUnitTest  # unit tests
+./gradlew assembleDebug      # build
 ```
 
 Add project-specific commands (coverage, integration tests) to this list when the project defines them.

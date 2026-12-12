@@ -14,3 +14,9 @@ tab_width = 2
 
 [*.md]
 trim_trailing_whitespace = false
+
+# Kotlin: 4-space indent per the official ktlint code style (overrides the
+# global 2-space default above, which would otherwise fail ktlintCheck).
+[*.{kt,kts}]
+indent_size = 4
+ktlint_code_style = ktlint_official
