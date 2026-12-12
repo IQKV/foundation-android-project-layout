@@ -1,0 +1,4 @@
+<resources>
+    <!-- Pre-Compose theme; Compose draws its own colors via AppNameTheme. -->
+    <style name="Theme.AppName" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
