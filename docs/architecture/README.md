@@ -18,6 +18,17 @@ com/iqkv/appname/
     └── home/            # Home screen composable (HomeScreen.kt)
 ```
 
+### Configuration
+
+Build types are declared in `app/build.gradle.kts`:
+
+- `debug` — development, `API_BASE_URL` = `https://api.dev.example.com`
+- `staging` — `initWith(debug)` plus the `.staging` application ID suffix
+- `release` — minified and resource-shrunk, `API_BASE_URL` = `https://api.example.com`
+
+Per-variant values go through `buildConfigField` (`buildConfig = true` in
+`buildFeatures`) and are read as `BuildConfig.API_BASE_URL`.
+
 ### Data flow
 
 Describe how a user action travels through the app.

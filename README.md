@@ -63,6 +63,18 @@ pnpm run formatter:check
 pnpm run lint
 ```
 
+## Build Variants
+
+`app/build.gradle.kts` defines three build types. Each variant's API endpoint is emitted as a `BuildConfig` field, read via `BuildConfig.API_BASE_URL`.
+
+| Variant   | Application ID             | `API_BASE_URL`                | Notes                                  |
+| --------- | -------------------------- | ----------------------------- | -------------------------------------- |
+| `debug`   | `com.iqkv.appname`         | `https://api.dev.example.com` | Development builds                     |
+| `staging` | `com.iqkv.appname.staging` | `https://api.dev.example.com` | Debug copy with its own application ID |
+| `release` | `com.iqkv.appname`         | `https://api.example.com`     | Minified and resource-shrunk           |
+
+Build one explicitly, for example `./gradlew assembleStaging`.
+
 ## Project Structure
 
 ```

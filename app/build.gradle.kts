@@ -21,10 +21,21 @@ android {
     }
 
     buildTypes {
+        debug {
+            buildConfigField("String", "API_BASE_URL", "\"https://api.dev.example.com\"")
+        }
+        create("staging") {
+            // A debuggable copy of debug with its own application ID, so it can be installed side by side.
+            initWith(getByName("debug"))
+            applicationIdSuffix = ".staging"
+            isDebuggable = true
+        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            buildConfigField("String", "API_BASE_URL", "\"https://api.example.com\"")
+            // signingConfig = ...
         }
     }
 
@@ -35,6 +46,7 @@ android {
 
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 }
 
