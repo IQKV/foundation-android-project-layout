@@ -5,7 +5,17 @@ between them.
 
 ### Layers
 
-- List the main layers (presentation, domain, data) and their responsibilities.
+> The app starts with presentation only. Add domain and data layers here as they appear.
+
+Source packages live under `app/src/main/java/com/iqkv/appname/`:
+
+```
+com/iqkv/appname/
+├── MainActivity.kt      # Activity entry point: edge-to-edge + AppNameTheme + HomeScreen
+└── ui/
+    ├── theme/           # Material 3 theme (Theme.kt)
+    └── home/            # Home screen composable (HomeScreen.kt)
+```
 
 ### Data flow
 
@@ -17,4 +27,5 @@ Describe the testing strategy and where tests live.
 
 ### Extending
 
-Describe where to add a new feature or module.
+Add a screen as `ui/<feature>/<Feature>Screen.kt` with a `@Preview`, then call it from
+`MainActivity` (or a navigation host). Shared helpers go in a `core/` package.
