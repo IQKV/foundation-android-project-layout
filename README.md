@@ -35,6 +35,7 @@ The template ships a **minimal Jetpack Compose app** (`app/`) — an `AppNameApp
 ## Tech Stack
 
 - Kotlin + Jetpack Compose (Material 3), built with Android Gradle plugin 9
+- AndroidX Compose BOM, Core KTX, Lifecycle, and Navigation Compose
 - Node.js >= 24.11.0 & pnpm (repository tooling: git hooks, formatter, linter, release)
 - Husky + lint-staged for git hooks
 - Commitlint (Conventional Commits) + Commitizen
