@@ -11,8 +11,9 @@ Source packages live under `app/src/main/java/com/iqkv/appname/`:
 
 ```
 com/iqkv/appname/
-├── MainActivity.kt      # Activity entry point: edge-to-edge + AppNameTheme + HomeScreen
+├── MainActivity.kt      # Activity entry point: edge-to-edge + AppNameTheme + AppNavHost
 └── ui/
+    ├── AppNavHost.kt    # NavHost with the "home" start destination
     ├── theme/           # Material 3 theme (Theme.kt)
     └── home/            # Home screen composable (HomeScreen.kt)
 ```
@@ -27,5 +28,5 @@ Describe the testing strategy and where tests live.
 
 ### Extending
 
-Add a screen as `ui/<feature>/<Feature>Screen.kt` with a `@Preview`, then call it from
-`MainActivity` (or a navigation host). Shared helpers go in a `core/` package.
+Add a screen as `ui/<feature>/<Feature>Screen.kt` with a `@Preview`, then register it in
+`ui/AppNavHost.kt`. Shared helpers go in a `core/` package.
