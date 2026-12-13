@@ -14,7 +14,7 @@ This template gives you a production-ready starting point for a new Android repo
 - **Release tooling** — `release-it` with the conventional-changelog plugin
 - **Agent guidance** — `AGENTS.md` describing the working agreement and quality gates
 
-The template ships a **minimal Jetpack Compose app** (`app/`) — a `MainActivity` entry point that hosts a thin `AppNavHost` navigation graph (`ui/`) with a `ui/home` screen, Material 3 theming (`ui/theme`) with dynamic color, and an edge-to-edge layout — as the starting point to build on.
+The template ships a **minimal Jetpack Compose app** (`app/`) — an `AppNameApplication` process entry point and a `MainActivity` that hosts a thin `AppNavHost` navigation graph (`ui/`) with a `ui/home` screen, Material 3 theming (`ui/theme`) with dynamic color, and an edge-to-edge layout — as the starting point to build on.
 
 ## Template Usage
 

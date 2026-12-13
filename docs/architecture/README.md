@@ -11,11 +11,12 @@ Source packages live under `app/src/main/java/com/iqkv/appname/`:
 
 ```
 com/iqkv/appname/
-├── MainActivity.kt      # Activity entry point: edge-to-edge + AppNameTheme + AppNavHost
+├── AppNameApplication.kt  # Application subclass, Android process entry point
+├── MainActivity.kt        # Activity entry point: edge-to-edge + AppNameTheme + AppNavHost
 └── ui/
-    ├── AppNavHost.kt    # NavHost with the "home" start destination
-    ├── theme/           # Material 3 theme (Theme.kt)
-    └── home/            # Home screen composable (HomeScreen.kt)
+    ├── AppNavHost.kt      # NavHost with the "home" start destination
+    ├── theme/             # Material 3 theme (Theme.kt)
+    └── home/              # Home screen composable (HomeScreen.kt)
 ```
 
 ### Configuration
