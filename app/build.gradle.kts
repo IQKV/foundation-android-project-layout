@@ -10,9 +10,10 @@ android {
     namespace = "com.iqkv.appname"
     // Compose 1.13.x requires a platform with the 37.1+ minor API level.
     compileSdk {
-        version = release(37) {
-            minorApiLevel = 2
-        }
+        version =
+            release(37) {
+                minorApiLevel = 2
+            }
     }
 
     defaultConfig {
