@@ -31,7 +31,7 @@ jobs:
         uses: android-actions/setup-android@v4
 
       - name: Install the SDK packages
-        run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
+        run: sdkmanager "platforms;android-37.2" "build-tools;37.0.0"
 
       - name: Lint
         run: ./gradlew ktlintCheck lintDebug

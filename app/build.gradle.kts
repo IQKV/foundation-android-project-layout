@@ -8,7 +8,12 @@ plugins {
 
 android {
     namespace = "com.iqkv.appname"
-    compileSdk = 37
+    // Compose 1.13.x requires a platform with the 37.1+ minor API level.
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "com.iqkv.appname"
