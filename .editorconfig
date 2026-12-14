@@ -20,3 +20,5 @@ trim_trailing_whitespace = false
 [*.{kt,kts}]
 indent_size = 4
 ktlint_code_style = ktlint_official
+# Compose entry points must be PascalCase, which the ktlint naming rule otherwise rejects.
+ktlint_function_naming_ignore_when_annotated_with = Composable
