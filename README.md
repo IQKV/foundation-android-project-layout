@@ -1,4 +1,6 @@
-# Android App Project Layout 🚀
+# Android App Project Layout
+
+[![License](https://img.shields.io/github/license/IQKV/foundation-android-project-layout?style=flat-square)](LICENSE)
 
 GitHub template for bootstrapping Android app repositories on the iQ Key Value platform. Provides the standard repository layout — docs skeleton, GitHub community health files, CI workflows, git hooks, and a dev container — plus a minimal, fully native Kotlin/Jetpack Compose app module to build on.
 
@@ -23,14 +25,6 @@ The template ships a **minimal Jetpack Compose app** (`app/`) — an `AppNameApp
 3. Rename the `com.iqkv.appname` namespace/application ID and the `AppName` theme
 4. Rewrite this `README.md` — use [README.template.md](README.template.md) as the target structure
 5. Delete `scaffolding.md` when you are done
-
-## Quick Links
-
-- [API Documentation](./docs/api/README.md)
-- [Architecture Overview](./docs/architecture/README.md)
-- [Deployment Guide](./docs/deployment/README.md)
-- [Contributing Guidelines](.github/CONTRIBUTING.md)
-- [Scaffolding Guide](scaffolding.md)
 
 ## Tech Stack
 
@@ -91,10 +85,36 @@ Build one explicitly, for example `./gradlew assembleStaging`.
 └── package.json        # Repository tooling and scripts
 ```
 
-## 📜 License
+## Documentation
 
-MIT License — see [LICENSE](LICENSE).
+- [API Documentation](./docs/api/README.md)
+- [Architecture Overview](./docs/architecture/README.md)
+- [Deployment Guide](./docs/deployment/README.md)
+- [Contributing Guidelines](.github/CONTRIBUTING.md)
+
+## Branch Strategy
+
+> **Template note:** This is the default strategy shipped with the template. Replace it with whatever model fits your team (Gitflow, GitHub Flow, environment branches, etc.) — update branch names, CI triggers, and protection rules to match.
+
+This template uses **scaled trunk-based development**:
+
+- `dev` is the trunk — always stable and deployable
+- Short-lived feature/bugfix branches merge into `dev` via pull request
+- Releases are cut from `dev` as annotated tags (`v1.2.0`) — no separate release branch
+
+```
+dev  ← trunk
+├── feature/*
+├── bugfix/*
+├── improvement/*
+├── hotfix/*
+└── rfc/*
+```
 
 ## Contributing
 
 Please read our [Contributing Guidelines](.github/CONTRIBUTING.md) and [Code of Conduct](.github/CODE_OF_CONDUCT.md).
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.

@@ -1,53 +1,81 @@
-# Project Name 🚀
+# Project Name
 
-<!-- TEMPLATE: This README.template.md is a starter template. Copy parts into your real README.md and replace placeholders. -->
+<!-- Replace the title above with your app name. Optionally add one quiet badge line:
+[![License](https://img.shields.io/github/license/ORG/REPO?style=flat-square)](LICENSE) -->
 
-<details>
-  <summary><strong>How to use this template (click to expand)</strong></summary>
+Short description of what this app does and who it is for.
 
-1. Rename the title above to your project name and optionally add a logo below it.
-2. Add badges (CI, tests, coverage, license) under the title.
-3. Fill each section below with your actual project content.
-4. Replace placeholder commands and code blocks with real ones.
-5. Remove this guidance block when you are done.
+## About
 
-</details>
+<!-- Describe the problem this app solves and the value it delivers. Up to one short line per bullet. -->
 
-> **One-line value proposition** — what problem does this solve and who is it for?
+- **Capability** — a short, concrete description.
+- **Capability** — a short, concrete description.
+- **Who it's for** — the user this app serves.
 
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+## Tech Stack
 
----
+- Kotlin + Jetpack Compose (Material 3), built with Android Gradle plugin 9
+- AndroidX Compose BOM, Core KTX, Lifecycle, and Navigation Compose
+- Node.js & pnpm for repository tooling (git hooks, formatter, linter, release)
 
-## 🎯 What Is This?
+## Prerequisites
 
-Two or three sentences describing the project:
+- Android Studio with Android SDK 37 and JDK 17+ (to build the app)
+- Node.js >= 24.11.0 & pnpm (git hooks and tooling)
+- Git
 
-- **🎯 Purpose**: what it does (not how)
-- **💡 Key benefit**: why someone should care
-- **✅ Status**: production-ready, experimental, or in development
-- **🔧 Use case**: when to use it
+## Quick Start
 
-## ⚡ Quick Start
+```bash
+# Clone the repository
+git clone <repository-url> my-android-app
+cd my-android-app
 
-Describe how to clone the repository, open the project in Android Studio, and build and run it.
+# Install git hooks and tooling
+pnpm install
 
-## 📖 Usage
+# Check formatting and linting
+pnpm run formatter:check
+pnpm run lint
+```
 
-Show the simplest useful example, then common scenarios.
+Open the project in Android Studio and run the `app` configuration, or build from the command line with `./gradlew assembleDebug`.
 
-## 🏗️ Architecture
+## Build Variants
 
-Briefly describe the components and how they fit together.
+`app/build.gradle.kts` defines three build types. Each variant's API endpoint is emitted as a `BuildConfig` field, read via `BuildConfig.API_BASE_URL`.
 
-## 🔧 Configuration
+| Variant   | Application ID             | `API_BASE_URL`                | Notes                                  |
+| --------- | -------------------------- | ----------------------------- | -------------------------------------- |
+| `debug`   | `com.iqkv.appname`         | `https://api.dev.example.com` | Development builds                     |
+| `staging` | `com.iqkv.appname.staging` | `https://api.dev.example.com` | Debug copy with its own application ID |
+| `release` | `com.iqkv.appname`         | `https://api.example.com`     | Minified and resource-shrunk           |
 
-Document build variants, flavors, and any environment-specific configuration.
+Build one explicitly, for example `./gradlew assembleStaging`.
 
-## 🧪 Development
+## Project Structure
 
-Document the local build, test, and formatting commands for this project.
+```
+.
+├── app/                # Jetpack Compose app module (Kotlin source + resources)
+├── docs/               # API / architecture / deployment documentation stubs
+├── gradle/             # Version catalog (libs.versions.toml) and wrapper
+├── AGENTS.md           # Working agreement and quality gates
+└── package.json        # Repository tooling and scripts
+```
 
-## 📜 License
+## Documentation
 
-MIT License — see [LICENSE](LICENSE).
+- [API Documentation](./docs/api/README.md)
+- [Architecture Overview](./docs/architecture/README.md)
+- [Deployment Guide](./docs/deployment/README.md)
+- [Contributing Guidelines](.github/CONTRIBUTING.md)
+
+## Contributing
+
+Please read our [Contributing Guidelines](.github/CONTRIBUTING.md) and [Code of Conduct](.github/CODE_OF_CONDUCT.md).
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
