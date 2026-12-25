@@ -1,6 +1,6 @@
 # Android App Project Layout
 
-[![License](https://img.shields.io/github/license/IQKV/foundation-android-project-layout?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/github/license/IQKV/standard-android-project-layout?style=flat-square)](LICENSE)
 
 GitHub template for bootstrapping Android app repositories on the iQ Key Value platform. Provides the standard repository layout — docs skeleton, GitHub community health files, CI workflows, git hooks, and a dev container — plus a minimal, fully native Kotlin/Jetpack Compose app module to build on.
 
@@ -20,8 +20,8 @@ The template ships a **minimal Jetpack Compose app** (`app/`) — an `AppNameApp
 
 ## Template Usage
 
-1. Click **[Use this template](https://github.com/IQKV/foundation-android-project-layout/generate)** to create your repository
-2. Run through [scaffolding.md](scaffolding.md) to replace the `foundation-android-project-layout` / `@iqkv/foundation-android-project-layout` tokens
+1. Click **[Use this template](https://github.com/IQKV/standard-android-project-layout/generate)** to create your repository
+2. Run through [scaffolding.md](scaffolding.md) to replace the `standard-android-project-layout` / `@iqkv/standard-android-project-layout` tokens
 3. Rename the `com.iqkv.appname` namespace/application ID and the `AppName` theme
 4. Rewrite this `README.md` — use [README.template.md](README.template.md) as the target structure
 5. Delete `scaffolding.md` when you are done
@@ -47,7 +47,7 @@ The template ships a **minimal Jetpack Compose app** (`app/`) — an `AppNameApp
 
 ```bash
 # Clone the repository (or create one from the template)
-git clone https://github.com/IQKV/foundation-android-project-layout.git my-android-app
+git clone https://github.com/IQKV/standard-android-project-layout.git my-android-app
 cd my-android-app
 
 # Install git hooks and tooling

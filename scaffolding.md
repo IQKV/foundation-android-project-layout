@@ -1,7 +1,7 @@
 # Scaffolding a New Project from This Template
 
 Every token that must be replaced when creating a new project from
-`foundation-android-project-layout`, and the files that reference it.
+`standard-android-project-layout`, and the files that reference it.
 
 ---
 
@@ -9,12 +9,12 @@ Every token that must be replaced when creating a new project from
 
 The example column uses a hypothetical **acme-app** project.
 
-| Token                                     | Kind            | Example replacement |
-| ----------------------------------------- | --------------- | ------------------- |
-| `foundation-android-project-layout`       | repository name | `acme-app`          |
-| `@iqkv/foundation-android-project-layout` | package name    | `@iqkv/acme-app`    |
-| `AppName`                                 | app name        | `AcmeApp`           |
-| `com.iqkv.appname`                        | application ID  | `com.iqkv.acmeapp`  |
+| Token                                   | Kind            | Example replacement |
+| --------------------------------------- | --------------- | ------------------- |
+| `standard-android-project-layout`       | repository name | `acme-app`          |
+| `@iqkv/standard-android-project-layout` | package name    | `@iqkv/acme-app`    |
+| `AppName`                               | app name        | `AcmeApp`           |
+| `com.iqkv.appname`                      | application ID  | `com.iqkv.acmeapp`  |
 
 ---
 
@@ -23,14 +23,14 @@ The example column uses a hypothetical **acme-app** project.
 ### 1. Copy and rename the repository
 
 ```bash
-cp -r foundation-android-project-layout acme-app
+cp -r standard-android-project-layout acme-app
 cd acme-app
 ```
 
 ### 2. Global text replacement
 
 ```
-foundation-android-project-layout  →  acme-app
+standard-android-project-layout  →  acme-app
 ```
 
 Common places: `README.md`, `package.json`, `docs/**`, `.github/**`,

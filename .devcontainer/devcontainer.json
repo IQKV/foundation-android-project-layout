@@ -1,5 +1,5 @@
 {
-  "name": "foundation-android-project-layout",
+  "name": "standard-android-project-layout",
   "image": "mcr.microsoft.com/devcontainers/base:bookworm",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {}
